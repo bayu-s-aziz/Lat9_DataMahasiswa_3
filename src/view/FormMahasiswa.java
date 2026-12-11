@@ -318,7 +318,7 @@ String nim   = txtNim.getText().trim();
     }//GEN-LAST:event_btnHapusActionPerformed
 
     private void btnResetActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnResetActionPerformed
-    resetForm();
+//    resetForm();
     }//GEN-LAST:event_btnResetActionPerformed
 
     /**
